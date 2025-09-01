@@ -1,13 +1,6 @@
 import os
 from pathlib import Path
 from decouple import config
-from dotenv import load_dotenv
-
-load_dotenv()  # loads .env automatically
-
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-# settings.py
-HF_API_KEY = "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"  # get from https://huggingface.co/settings/tokens
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
