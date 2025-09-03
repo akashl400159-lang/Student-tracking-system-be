@@ -8,7 +8,6 @@ from django.conf import settings
 from openai import OpenAI
 
 # Initialize OpenAI client
-client = OpenAI(api_key=getattr(settings, "OPENAI_API_KEY", None))
 
 
 @csrf_exempt

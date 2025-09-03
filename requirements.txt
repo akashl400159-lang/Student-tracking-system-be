@@ -10,3 +10,4 @@ Django==4.2.7
  pandas
  Pillow
  python-decouple
+ psycopg2-2.9.10

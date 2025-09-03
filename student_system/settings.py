@@ -59,11 +59,14 @@ WSGI_APPLICATION = "student_system.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql",
-        "NAME": config("DB_NAME", default="student_info_db"),
-        "USER": config("DB_USER", default="postgres"),
-        "PASSWORD": config("DB_PASSWORD", default="password"),
-        "HOST": config("DB_HOST", default="localhost"),
-        "PORT": config("DB_PORT", default="5432"),
+        "NAME": "postgres",  # usually default DB name in Supabase
+        "USER": "postgres",  # default Supabase DB user
+        "PASSWORD": "Mds@1242003",
+        "HOST": "db.qleunodhpewoosfxpgge.supabase.co",  # from Supabase
+        "PORT": "5432",
+        "OPTIONS": {
+            "sslmode": "require",
+        },
     }
 }
 # Password validation
